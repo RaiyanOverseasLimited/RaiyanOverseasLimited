@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Raiyan Overseas Ltd — Overseas Employment & Travel Agency</title>
+  <meta name="description" content="Raiyan Overseas Ltd — Overseas recruitment, travel, ticketing, visa services and tours. Reliable manpower & travel solutions from Bangladesh." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:,"> <!-- replace with your favicon -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo-placeholder.png" alt="Raiyan Overseas Ltd logo" class="logo" />
+        <div class="brand-text">
+          <h1>Raiyan Overseas Ltd</h1>
+          <p class="tagline">Trusted Overseas Employment & Travel Agency</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <button id="menu-toggle" aria-label="Toggle menu">☰</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#vacancies">Vacancies</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Overseas Recruitment • Visa • Flight Ticketing • Tours</h2>
+          <p>Professional manpower supply and travel services from Bangladesh to Middle East, Malaysia, Europe and beyond. Reliable, licensed and experienced.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#contact">Request Consultation</a>
+            <a class="btn ghost" href="#vacancies">View Vacancies</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="travel" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <h3 class="section-title">Our Services</h3>
+        <div class="grid services-grid">
+          <article class="service">
+            <h4>Overseas Recruitment</h4>
+            <p>Skilled & unskilled manpower supply to employers abroad with full documentation and pre-departure orientation.</p>
+          </article>
+          <article class="service">
+            <h4>Visa Assistance</h4>
+            <p>Tourist, work & business visas — application support, document checks and embassy appointment assistance.</p>
+          </article>
+          <article class="service">
+            <h4>Flight Ticketing</h4>
+            <p>Domestic & international ticket booking, group bookings, and travel itineraries with competitive fares.</p>
+          </article>
+          <article class="service">
+            <h4>Ticket & Tour Packages</h4>
+            <p>Custom tour packages, hotel booking, transport, and guided tour management.</p>
+          </article>
+          <article class="service">
+            <h4>Documentation & Attestation</h4>
+            <p>Medicals, passports, attestation, NOC processing and other paperwork services.</p>
+          </article>
+          <article class="service">
+            <h4>Post-Arrival Support</h4>
+            <p>Assistance with local placement, orientation, and employer follow-up for new workers abroad.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vacancies -->
+    <section id="vacancies" class="section alt">
+      <div class="container">
+        <h3 class="section-title">Current Vacancies</h3>
+        <p>Below are sample vacancies — update these with real job posts.</p>
+        <div class="vacancy-list">
+          <div class="vacancy">
+            <h4>Carpenter — Saudi Arabia</h4>
+            <p>Experience: 3+ years • Salary: Negotiable • Contract: 2 years</p>
+            <a class="btn small" href="#contact">Apply Now</a>
+          </div>
+          <div class="vacancy">
+            <h4>Housemaid — Malaysia</h4>
+            <p>Female candidates preferred • Salary: As per employer • Training provided</p>
+            <a class="btn small" href="#contact">Apply Now</a>
+          </div>
+          <div class="vacancy">
+            <h4>Construction Labor — Qatar</h4>
+            <p>Multiple vacancies • Daily tasks as assigned • Food & accommodation included</p>
+            <a class="btn small" href="#contact">Apply Now</a>
+          </div>
+        </div>
+        <p class="note">To add more vacancies, edit the HTML or manage with a CMS later.</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h3>About Raiyan Overseas Ltd</h3>
+          <p>Raiyan Overseas Ltd is a licensed recruitment and travel agency based in Bangladesh, providing end-to-end solutions for workers and travelers. We prioritize transparent contracts, legal compliance, and post-departure support.</p>
+          <ul>
+            <li>Licensed and experienced consultants</li>
+            <li>Pre-departure training and orientation</li>
+            <li>Strong employer networks abroad</li>
+            <li>Customer-first support and grievance handling</li>
+          </ul>
+        </div>
+        <div class="about-contact card">
+          <h4>Contact Details</h4>
+          <p><strong>Address:</strong> 123/4 ABC Road, Dhaka, Bangladesh (replace)</p>
+          <p><strong>Phone:</strong> +880 1X-XXXX-XXXX</p>
+          <p><strong>Email:</strong> info@raiyanoverseas.com</p>
+          <p><strong>Office Hours:</strong> Sat–Thu: 9:00 AM — 6:00 PM</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h3 class="section-title">Request Consultation / Apply</h3>
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form" method="POST" action="https://formspree.io/f/yourformid">
+            <!-- Replace action with your Formspree endpoint or server-side script -->
+            <label>
+              Full Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Phone
+              <input type="tel" name="phone" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Message / Vacancy applying for
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <div class="form-row">
+              <button type="submit" class="btn">Send Message</button>
+              <button type="reset" class="btn ghost">Reset</button>
+            </div>
+            <p class="form-note">If you don't want to use Formspree, change the form `action` to your mail endpoint or to: <code>mailto:info@raiyanoverseas.com</code> (note: mailto will open user's email client).</p>
+          </form>
+
+          <div class="map-card card">
+            <h4>Visit Our Office</h4>
+            <p>Use the map below (replace with your location embed)</p>
+            <!-- Example iframe; replace the src with real Google Maps embed for your office -->
+            <iframe width="100%" height="220" style="border:0" loading="lazy"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.902720...">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Raiyan Overseas Ltd. All rights reserved.</p>
+      <p>Licensed Agency — Registration No: <strong>XXXXXX</strong></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
